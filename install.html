@@ -106,6 +106,21 @@
   .topbar .back{height:36px;display:inline-flex;align-items:center;padding-block:0;line-height:1}
   .topbar .tmark{line-height:1}
   @media(max-width:560px){.topbar{height:50px;padding:8px 12px 8px 8px}.topbar .back{height:32px;padding-inline:11px;font-size:12px}}
+
+  /* hero in a peach panel at the site width (Figma "Install hero"): text on the right, illustration on the left, sitting on the bottom edge */
+  .heroWrap{margin-top:18px}
+  .head{background:#FEEBE0;border-radius:24px;padding:0 clamp(20px,6vw,72px);min-height:clamp(300px,37vw,463px);
+        display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:nowrap;overflow:hidden}
+  .htext{flex:0 1 450px;align-self:center;padding:40px 0;order:1}
+  .heroIll{width:clamp(280px,46vw,600px);max-width:55%;height:auto;flex:none;order:2;display:block;align-self:flex-end}
+  .kick{color:#E8402B}
+  h1{font-size:clamp(2.2rem,5.6vw,4rem)}
+  .lead{color:#2b2b2b;max-width:none}
+  @media(max-width:700px){
+    .head{flex-direction:column;align-items:stretch;padding:28px 20px 0;min-height:0;gap:18px}
+    .htext{padding:0;flex:none}
+    .heroIll{max-width:100%;width:100%;align-self:center}
+  }
 </style>
 </head>
 <body>
@@ -116,17 +131,18 @@
     <a href="index.html" class="back">חזרה ללוח</a>
   </nav>
 </div>
-<div class="wrap">
-
-  <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
+<div class="sitewrap heroWrap">
   <header class="head">
     <div class="htext">
       <div class="kick">להתקנה</div>
-      <h1>שימו את <span class="o">zuzu</span><br>על מסך הבית</h1>
+      <h1>שימו את zuzu<br>על מסך הבית</h1>
       <p class="lead">רוצים להוסיף את זוזו לטלפון כמו אפליקציה? פתיחה במסך מלא, בלי לחפש בדפדפן. בלי הורדה מחנות, בלי הרשמה.</p>
     </div>
-    <img class="heroIll" src="zuzu-phone.svg?v=5" alt="הוספת האייקון של zuzu למסך הטלפון">
+    <img class="heroIll" src="assets/zuzu-phone-install.svg" alt="הוספת האייקון של zuzu למסך הטלפון">
   </header>
+</div>
+<div class="wrap">
 
   <div class="seg" id="seg" role="group" aria-label="בחרו את סוג הטלפון">
     <button type="button" data-p="ios" class="on" aria-pressed="true" aria-controls="p-ios">אייפון</button>
@@ -168,8 +184,8 @@
     <h2>למה בכלל?</h2>
     <p>אחרי ההוספה zuzu נפתח כמו אפליקציה רגילה — מהיר, במסך מלא ובלי שורת כתובת. הלוח עדכני תמיד כשיש אינטרנט, והרשימה האחרונה זמינה גם כשאתם אופליין.</p>
   </section>
-  </main>
 </div>
+</main>
 
 <footer><div class="wrap">
   <span class="fmark">zuzu © 2026 · תנועה</span>
